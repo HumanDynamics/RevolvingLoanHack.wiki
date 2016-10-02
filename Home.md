@@ -18,7 +18,7 @@
 
 * Scalable open approach with a fast start roadmap
 
-* The initial mini test is planned to happen this year in Cambridge, Massachusetts and then will rollout in the Dominican Republic and Haiti border early next year.
+* The initial mini test is planned to happen this year in Cambridge, Massachusetts and then we plan to do field testing in the Dominican Republic and Haiti border early next year.
 
 ![Rudimentary Process Flow](https://github.com/HumanDynamics/RevolvingLoanHack/blob/master/schematics/IMG_7030.jpg)
 
