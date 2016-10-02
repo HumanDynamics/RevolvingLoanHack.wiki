@@ -26,6 +26,9 @@
 ## Value Propositions: 
 
 * Full automation of the lending process to make it less costly, faster and higher quality results (provide more capital to more people and projects and better rates and with lower risk of default or loans not paying off).
+
+* The existence of automation permits operators of a process focus on the job at hand and not the administrative or other procedural details that cause complications and delay.  Perhaps surprisingly, from the perspective of those needing access to capital, providers of revolving loan funds and other funding pools are challenged by the process of moving their money to qualified borrowers at a sufficient cadence and can have too much money sitting in their fund.  This document from the White House admonishes providers of a fund for this very problem: https://www.whitehouse.gov/sites/default/files/omb/assets/OMB/circulars/a133_compliance/2012/doc.doc
+
 * Providing a "startup in a box" for micro-lending to new businesses, as a way of enhancing the prospects of success for the new borrower (ie: via lower admin costs and better pay back processes and also better tracking of life cycle of the borrower)
 
 ## What personal and behavioral data might be accessible in context of potential field-test in Jimani, Dominican Republic (ie: Blockchain Border Bank)? 
