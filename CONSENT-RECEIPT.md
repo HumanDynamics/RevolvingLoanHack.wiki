@@ -1,0 +1,1 @@
+![](file:///Users/Caitlin/Desktop/Guide%20to%20Install%20Consent%20Receipt%20API%20·%20OpenConsent_ConsentReceipt%20Wiki.htm)
