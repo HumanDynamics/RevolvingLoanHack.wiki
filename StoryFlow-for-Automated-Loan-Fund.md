@@ -48,3 +48,8 @@ Healthcare sector is one of the sectors that use revolving loan funds (and revol
 * See: http://www.gemino.com/revolving-lines-of-credit
 
 * http://www.healthy.arkansas.gov/programsServices/hometownHealth/Pages/RevolvingFund.aspx
+
+## Who owns the personal data being shared and powering this new model for assessing loan risk?
+
+* One option is "no change" and in this scenario Google, Facebook, etc continue in their current roles and the permissions provided by the borrower merely enable additional bi-lateral share of data with the lender;
+* Option 2: The data is contained by a trusted fiduciary personal data service provider, such as a credit union or perhaps even as a service offered by the revolving loan fund provider.
