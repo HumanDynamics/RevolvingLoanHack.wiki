@@ -10,7 +10,8 @@
 
 This is a
 
-(https://github.com/HumanDynamics/RevolvingLoanHack/blob/master/schematics/RLF-HealthRelated-Screenshots/Screen%20Shot%202016-10-02%20at%2011.10.50%20AM.png)
+<img width="996" alt="screen shot 2016-10-02 at 11 10 50 am" src="https://cloud.githubusercontent.com/assets/8837791/19022055/a781ea6e-8894-11e6-97ea-cd8a107f4c8b.png">
+
 
 ## Over the last several hours we hacked together:
 
