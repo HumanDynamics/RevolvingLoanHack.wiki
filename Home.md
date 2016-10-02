@@ -4,7 +4,7 @@
 
 ## The Vision
 
-* This is an open source project to test the hypothesis that a single automated system using analytics and blockchains will enable revolving loan funds to provide faster access to more capital to entrepreneurs for startups and existing businesses and other needs.
+* This is an open source project to test the hypothesis that a single automated system using analytics and blockchains will enable revolving loan funds to provide faster access to more capital for startups and existing businesses and other needs.
 
 * The new data science of social physics can transform access to capital with personal behavioral data analytics leveraging a user-controlled new deal on data. The blockchain integration ensures evidence borrower's payment and other financial behavior is created and preserved in a publicly accessible and verifiable way that can help create and build credit worthiness over time for those that do not have access or enough access currently,
 
