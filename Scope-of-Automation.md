@@ -1,5 +1,19 @@
 **The Lifecycle of Revolving Loan Funds from Inception to Successful Dissolution**
 
+The following processes, events and components may be in scope of the initial project to use DevOps for data-driven Revolving Loan Funds on blockchain
+
+
+## BLT: Business, Legal and Technical Life-Cycle Integration
+
+* **DOCKER**: Use docker image to containerize the entire entity, business processes and legal procedures of the loan fund
+* **VALCU.co**: Use Valcu.co to automatically create a valid legal business entity (corp or llc) with Delaware Secretary of State (once incorporation is complete, extend this for grabbing the tax ID and creating bank account to hold the fund using API with selected depository institution)
+* **Web Banking**: Use and integrated automated decision processes of the fund with the API selected partner bank to transact authorized web-based disbursals and repayments and pay routine expenses to operate the fund 
+* **GitHub**: Use GitHub for the code and integrate AWS image of pre-configured template-base software that is customized by/for those starting up the loan fund
+* **Cloud**: Use image of working instance of AWS/Rackspace/Azure/CloudFoundry/etc server, data stores, rules-engine (BPML 2), normalized/consistent platform & services and apps for loan officers, staff and auditors as well as for external web-based front-facing mobile app for loan application and notices to applicants or borrowers; authoritative single data store to drive the entire financial entity and enable breakthrough business intelligence and operations optimization; integrations with external payment, accounting, marketing and other key business or legal services; 
+* **Blockchain for Identity**: Use ConsenSys' UPort, Blockstack or other available API-based service for locating individual or organizational unique identifiers and other identity attributes (this person has a KYC-verified account, that organization has over $50,000 in checking acct, confirm current postal address, etc)
+* **Blockchain for Distributed Ledger**: Use Tierion, (blocksign, etc) to ensure proof of key transactional events (eg loan application as received; loan contract and terms as agreed; fact that a loan was successfully paid off, etc) by entering a hash of the relevant record(s) on the Bitcoin and/or Ethereum public blockchains and including reference to the address of that entry in the legal and business documents of or sent to the parties
+* **Regulatory Filings**: Use government agency API interfaces to integrate timely and accurate reports, filings and other communications with regulatory, oversight, tax, permit/license providing; employee/hr or other governmental and private organizations with oversight authority
+
 ## Key RLF Processes:
 
 * Establish lending criteria
