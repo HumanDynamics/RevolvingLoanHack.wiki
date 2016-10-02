@@ -8,6 +8,10 @@
 
 * The new data science of social physics can transform access to capital with personal behavioral data analytics leveraging a user-controlled new deal on data. The blockchain integration ensures evidence borrower's payment and other financial behavior is created and preserved in a publicly accessible and verifiable way that can help create and build credit worthiness over time for those that do not have access or enough access currently,
 
+This is a
+
+(https://github.com/HumanDynamics/RevolvingLoanHack/blob/master/schematics/RLF-HealthRelated-Screenshots/Screen%20Shot%202016-10-02%20at%2011.10.50%20AM.png)
+
 ## Over the last several hours we hacked together:
 
 * [An Automatable Workflow](https://github.com/HumanDynamics/RevolvingLoanHack/blob/master/schematics/RLF_Sequence.png): To show the process and approval chains, using XML Metadata Interchange (XMI) compliant modeling tools
