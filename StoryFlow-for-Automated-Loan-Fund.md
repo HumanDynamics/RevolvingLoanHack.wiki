@@ -1,7 +1,7 @@
 
 ## The vision is: 
 
-* Imagine that...
+* Imagine that there
 
 * What if...
 
