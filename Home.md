@@ -18,3 +18,5 @@ The new data science of social physics can transform access to capital with pers
 ## Why This Matters
 
 * Scalable - the initial mini test is planned to happen this year in Cambridge, Massachusetts and then will rollout in the Dominican Republic and Haiti border early next year.
+
+
