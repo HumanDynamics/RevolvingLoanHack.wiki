@@ -4,7 +4,7 @@
 
 ## The Vision
 
-* This is an open source project to test the hypothesis that a single automated system using analytics and blockchains will enable revolving loan funds to provide faster access to to more capital for more people and more projects.  
+* This is an open source project to test the hypothesis that a single automated system using analytics and blockchains will enable revolving loan funds to provide faster access to more capital to entrepreneurs for startups and existing businesses and other needs.
 
 ## Over the last several hours we hacked together:
 
