@@ -8,10 +8,11 @@
 
 ## Over the last several hours we hacked together:
 
-* An Automatable Workflow: To show the process and approval chains, using XML Metadata Interchange (XMI) compliant modeling tools,
+* An Automatable Workflow: To show the process and approval chains, using XML Metadata Interchange (XMI) compliant modeling tools
 * Working Mobile Friendly Website: To show a sketch of user experience and journey using Ruby on Rails
 
 ![Rudimentary Process Flow](https://github.com/HumanDynamics/RevolvingLoanHack/blob/master/schematics/RLF_Sequence.png)
 
 ## Why This Matters
 
+* The new data science of social physics can transform access to capital with personal behavioral data analytics leveraging a user-controlled new deal on data.  The blockchain integration ensures evidence borrower's payment and other financial behavior is created and preserved in a publicly accessible and verifiable way that can help create and build credit worthiness over time for those that do not have access or enough access currently,
