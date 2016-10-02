@@ -1,7 +1,7 @@
 
 ## The vision is: 
 
-* Imagine that there
+* Imagine getting a loan that takes place over
 
 * What if...
 
