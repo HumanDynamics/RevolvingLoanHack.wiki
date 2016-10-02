@@ -8,7 +8,7 @@
 
 * The new data science of social physics can transform access to capital with personal behavioral data analytics leveraging a user-controlled new deal on data. The blockchain integration ensures evidence borrower's payment and other financial behavior is created and preserved in a publicly accessible and verifiable way that can help create and build credit worthiness over time for those that do not have access or enough access currently,
 
-This is a
+The Healthcare sector is one of the sectors that use revolving loan funds (and revolving credit as well) as well as education, energy, agriculture, small business and many other important activities in the economy and society.
 
 <img width="996" alt="screen shot 2016-10-02 at 11 10 50 am" src="https://cloud.githubusercontent.com/assets/8837791/19022055/a781ea6e-8894-11e6-97ea-cd8a107f4c8b.png">
 
