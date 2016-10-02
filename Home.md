@@ -19,4 +19,5 @@ The new data science of social physics can transform access to capital with pers
 
 * Scalable - the initial mini test is planned to happen this year in Cambridge, Massachusetts and then will rollout in the Dominican Republic and Haiti border early next year.
 
+https://github.com/HumanDynamics/RevolvingLoanHack/blob/master/schematics/IMG_7030.jpg
 
