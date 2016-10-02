@@ -46,3 +46,5 @@ Healthcare sector is one of the sectors that use revolving loan funds (and revol
 * See: https://www.ruralhealthinfo.org/funding/types/loans
 
 * See: http://www.gemino.com/revolving-lines-of-credit
+
+* http://www.healthy.arkansas.gov/programsServices/hometownHealth/Pages/RevolvingFund.aspx
