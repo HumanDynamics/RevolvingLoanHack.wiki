@@ -6,18 +6,19 @@
 
 * This is an open source project to test the hypothesis that a single automated system using analytics and blockchains will enable revolving loan funds to provide faster access to more capital to entrepreneurs for startups and existing businesses and other needs.
 
-The new data science of social physics can transform access to capital with personal behavioral data analytics leveraging a user-controlled new deal on data. The blockchain integration ensures evidence borrower's payment and other financial behavior is created and preserved in a publicly accessible and verifiable way that can help create and build credit worthiness over time for those that do not have access or enough access currently,
+* The new data science of social physics can transform access to capital with personal behavioral data analytics leveraging a user-controlled new deal on data. The blockchain integration ensures evidence borrower's payment and other financial behavior is created and preserved in a publicly accessible and verifiable way that can help create and build credit worthiness over time for those that do not have access or enough access currently,
 
 ## Over the last several hours we hacked together:
 
-* An Automatable Workflow: To show the process and approval chains, using XML Metadata Interchange (XMI) compliant modeling tools
-* Working Mobile Friendly Website: To show a sketch of user experience and journey using Ruby on Rails
+* [An Automatable Workflow](https://github.com/HumanDynamics/RevolvingLoanHack/blob/master/schematics/RLF_Sequence.png): To show the process and approval chains, using XML Metadata Interchange (XMI) compliant modeling tools
 
-![Rudimentary Process Flow](https://github.com/HumanDynamics/RevolvingLoanHack/blob/master/schematics/RLF_Sequence.png)
+* [Working Mobile Friendly Website](https://obscure-hamlet-99782.herokuapp.com): To show a sketch of user experience and journey using Ruby on Rails
 
 ## Why This Matters
 
-* Scalable - the initial mini test is planned to happen this year in Cambridge, Massachusetts and then will rollout in the Dominican Republic and Haiti border early next year.
+* Scalable open approach with a fast start roadmap
 
-https://github.com/HumanDynamics/RevolvingLoanHack/blob/master/schematics/IMG_7030.jpg
+* The initial mini test is planned to happen this year in Cambridge, Massachusetts and then will rollout in the Dominican Republic and Haiti border early next year.
+
+![Rudimentary Process Flow](https://github.com/HumanDynamics/RevolvingLoanHack/blob/master/schematics/IMG_7030.jpg)
 
