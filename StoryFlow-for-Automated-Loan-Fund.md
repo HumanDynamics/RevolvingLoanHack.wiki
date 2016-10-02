@@ -23,9 +23,15 @@
 
 # NOTES
 
+## Value Propositions: 
 
-* Value prop: full automation of the lending process to make it less costly, faster and higher quality results (provide more capital to more people and projects and better rates and with lower risk of default or loans not paying off).
+* Full automation of the lending process to make it less costly, faster and higher quality results (provide more capital to more people and projects and better rates and with lower risk of default or loans not paying off).
 * Providing a "startup in a box" for micro-lending to new businesses, as a way of enhancing the prospects of success for the new borrower (ie: via lower admin costs and better pay back processes and also better tracking of life cycle of the borrower)
+
+## What personal and behavioral data might be accessible in context of potential field-test in Jimani, Dominican Republic (ie: Blockchain Border Bank)? 
+
+* Geolocation and place-based records showing mobility patterns and time/attendance at Micfa (church) and COTDEMI local coop (work)
+* Payback of microloans for phones, tablets, etc 
 
 ## What can be localized and customized?
 
