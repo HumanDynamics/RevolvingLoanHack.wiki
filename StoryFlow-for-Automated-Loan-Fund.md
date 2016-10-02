@@ -38,3 +38,11 @@
 * Templates based on the purpose and mission of the fund and types of loans and borrowers envisioned (ie: rural ag different from urban app startup etc)
 * The relevant datasets and algorithms will also differ
 * The criteria and risk thresholds will differ and be based on the decision of the providers of the fund.
+
+## How does this relate to healthcare?
+
+Healthcare sector is one of the sectors that use revolving loan funds (and revolving credit as well)) as well as education, energy, agriculture, small business and many other important activities in the economy and society.
+
+* See: https://www.ruralhealthinfo.org/funding/types/loans
+
+* See: http://www.gemino.com/revolving-lines-of-credit
