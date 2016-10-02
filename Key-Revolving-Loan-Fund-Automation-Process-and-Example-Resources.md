@@ -1,4 +1,8 @@
-## Context for These Funds:
+Background and survey of relevant resources involved in scoping, hacking and testing an automated revolving loan fund "in a box" prototype and pilot project. 
+
+# Revolving Loan Fund Context 
+
+## Fundamentals of Revolving Loan Fund
 
 ### From Business and Community Lenders of Texas
 
@@ -84,7 +88,7 @@ Starting a Revolving Loan Fund: If small businesses in a community have issues a
 * Promote the RLF and capitalize with funds from grants and individual donations.
 * Provide loans and technical assistance to borrowers.
 
-Revolving Loan Fund Links
+## Revolving Loan Fund Relevant Links
 
 National Resources
 
@@ -127,7 +131,9 @@ Salt Lake City – Small Business Revolving Loan Fund
 http://www.slcgov.com/ced/hand/smllbusness.htm
 
 
-## Steps I Had in Mind: 
+# Proof of Concept 
+
+## Notional Processes and Components for Automated Loan Fund
 
 The idea is to build software that will: disburse $500 worth of short term loans to to five test borrowers.. totally automated through AWS cloud service and logged on Ethereum blockchain... or that's the plan at least).   It it goes well, we hope to have something ready for a field-test of some type Caitlin can use in the DR later this winter. ...
 
@@ -146,3 +152,47 @@ The idea is to build software that will: disburse $500 worth of short term loans
 7) Configure and integrate back-end code for simple accounting, marketing (just a Google AdWords integration), and to make blockchain entries of key events (the contract reflecting origination of each loan, each loan payment by the borrower and each key legal notice such as loan payoff or notice of default); 
 
 8) Configure and integrate back-end "rules-based, data-driven process code" to routing and initial analysis of loan applications, providing risk score and recommended action to the fund officer on a decision support page and handle key events like notices and account status updates accompanying final loan payment or elevating notices accompanying non-payment  (using simplified XBRL data tagging and BPML 2 workflow/approval rules) 
+
+# Automation Context 
+
+(from Automated Business and Legal Entity open source project)
+
+## Other homes of parts of the project:
+
+* https://github.com/HumanDynamics/loan-hack
+* https://github.com/HumanDynamics/BlockCreditUnion
+* https://github.com/HumanDynamics/LegalEntity/wiki/Notional-Architectural-Approach
+* https://github.com/HumanDynamics/automatrust
+* https://law.mit.edu/automated-credit-union
+* http://computablelaw.org
+
+## Conceptual sketches of automated business entities 
+
+* **Q: What is an "Automated Legal Entity" Anyway?** 
+* **A: From the Project README.md: https://github.com/LegalEntity/Machine/blob/gh-pages/README.md
+* **A: From the Original DAOHub** (also happen to be legal entities and autonomous):
+* https://github.com/DAOhub/framework/wiki/Lions-and-CorpBots-and-DAOs---Oh-Wow!
+* https://github.com/DAOhub/framework/wiki/Potential-Success-Metrics
+* https://github.com/DAOhub/framework/wiki/Further-Clarifying-Expected-Prototype-Scenarios-and-Outcomes
+* **A: From the CorpBot.com Project**: (But I can't find my notes yet...stand by)
+
+**Relevant Legal Wrappers of Distributed Networks**
+* http://csrc.nist.gov/publications/drafts/nistir-7924/draft_nistir_7924.pdf
+* http://idfederation.org/wp-content/uploads/2014/05/Final-Trust-Framework-20140429-web.pdf
+* http://openpds.media.mit.edu/documents/System_Rules.pdf
+
+## Potential longer term architecture resources:
+
+Clojure/Datomic AWS/Microservices Nubank Example FI Architectural Approach:
+
+* NuBank example modern architecture FI: https://www.youtube.com/watch?v=7lm3K8zVOdY
+* See: https://clojure.org and http://www.datomic.com (http://docs.datomic.com/clojure) and http://www.datomic.com/nubanks-story.html
+* Nubank architecture: http://www.thestrangeloop.com/2015/immutable-data-science-with-datomic-spark-and-kafka.html
+
+## Automated Systems Resources:
+* https://en.m.wikipedia.org/wiki/Comparison_of_business_integration_software and https://en.m.wikipedia.org/wiki/Enterprise_application_integration
+* https://en.wikipedia.org/wiki/Category:Distributed_computing_architecture and https://en.wikipedia.org/wiki/Autonomic_computing and https://en.wikipedia.org/wiki/Category:Inter-process_communication 
+* https://en.wikipedia.org/wiki/List_of_automation_protocols and https://en.wikipedia.org/wiki/Category:Automation
+* https://en.wikipedia.org/wiki/ZeroMQ and https://en.wikipedia.org/wiki/Category:Message-oriented_middleware and https://en.wikipedia.org/wiki/Category:Enterprise_application_integration and https://en.wikipedia.org/wiki/Autonomic_networking
+* https://github.com/LegalEntity/Machine/tree/gh-pages/ToScan
+
