@@ -1,0 +1,19 @@
+# ALFI Sprint
+* Draft Agenda: Accounting and Financial Management
+* Oct 16, 11am at CIC
+
+## Loan Accounting
+
+* Financial Statements 
+
+* Journal Entries of all Transaction
+
+## Loan Application 
+
+* Brainstorm the info desired from a) manual input to loan application form (employment, phone contract, income, etc) and b) permission-based access to personal data and other sources of info to assess credit worthiness (geo-location, social media, etc)
+
+* Example of automated application process: 
+
+## Next Steps: 
+
+* Criteria for loan approval or rejection 
