@@ -1,6 +1,8 @@
 # ALFI Sprint
 * Draft Agenda: Accounting and Financial Management
-* Oct 16, 11am at CIC
+* Oct 16, 11am - 12pm
+* CIC, (4th floor?)
+* Attendees Expected: Thomas, Yao, Caitlin and Dazza
 
 ## Loan Accounting
 
