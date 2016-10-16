@@ -9,4 +9,5 @@ This is the Kick-off night for our project and to get project participants to ge
 
 ## Technical, Testing, Documentation, Design
 
-If you want to learn more or contribute to this MIT open source project please sign-up here: https://docs.google.com/forms/d/1eGURIOUCNGigxKkx9ckj2iItrC15Vs9-Zz6acT193uA/edit
+**If you want to learn more or contribute to this MIT open source project please sign-up here:**  
+https://docs.google.com/forms/d/1eGURIOUCNGigxKkx9ckj2iItrC15Vs9-Zz6acT193uA/edit
