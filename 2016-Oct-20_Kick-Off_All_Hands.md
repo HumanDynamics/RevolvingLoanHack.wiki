@@ -5,7 +5,7 @@
 This is the Kick-off night for our project and to get project participants to get involved in the Automated Loan Fund Project.
 
 ## Business, Finance, Marketing
-
+* Proof of Concept, Hypotheses
 
 ## Technical, Testing, Documentation, Design
 
