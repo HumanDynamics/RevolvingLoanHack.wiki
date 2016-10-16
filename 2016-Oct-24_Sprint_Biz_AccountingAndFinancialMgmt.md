@@ -13,3 +13,4 @@
 * Identify the basic dynamics for both the risk profile and the cost of capital. We would like to 
 * Want to understand the a) the default rate and b) why the interest rates seem to differ from loan to loan
 * What kind of information would be helpful to model risk that exists and could be used?
+
