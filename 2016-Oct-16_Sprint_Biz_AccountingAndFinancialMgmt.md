@@ -1,5 +1,5 @@
 # ALFI Sprint
-* Draft Agenda: Accounting and Financial Management
+* Draft Agenda: Accounting and Financial Management https://github.com/HumanDynamics/RevolvingLoanHack/blob/master/ProjectPlan/Accounting/README.md
 * Oct 16, 11am - 12pm
 * CIC, (3rd floor?)
 * Attendees Expected: Thomas, Yao, Caitlin and Dazza
