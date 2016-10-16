@@ -18,4 +18,4 @@
 
 ## Next Steps: 
 
-* Caitlin to set up fact finding call for Thomas to understand envion,ent. 
+* Caitlin to set up fact finding call for Thomas and Caitlin to speak with people familiar with the community bank program and to better understand key aspects of the risk profile and existing dynamics.  Possibly, also explore the criteria for selection of new members of circles.
