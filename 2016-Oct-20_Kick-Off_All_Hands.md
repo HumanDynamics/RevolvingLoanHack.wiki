@@ -2,7 +2,7 @@
 * October 20th, 2016 from 6pm - 8:00pm
 * 1 Broadway, Cambridge MA; 4th Floor 
 
-This is the Kick-off night for our project and to get project participants to get involved with this project. analytics and blockchains for community-driven financial institutions.
+This is the Kick-off night for our project and to get project participants to get involved in the Automated Loan Fund Project.
 
 ## Business, Finance, Marketing
 
