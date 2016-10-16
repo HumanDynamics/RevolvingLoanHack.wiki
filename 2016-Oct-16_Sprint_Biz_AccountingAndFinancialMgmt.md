@@ -18,4 +18,4 @@
 
 ## Next Steps: 
 
-* Criteria for loan approval or rejection 
+* Caitlin to set up fact finding call for Thomas to understand envion,ent. 
