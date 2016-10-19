@@ -4,10 +4,10 @@
 
 ## Business Management  
 
-**Go over questions from IDB Workshop ** 
+**Go over questions from IDB Workshop** 
 https://github.com/HumanDynamics/RevolvingLoanHack/blob/master/ProjectPlan/IDB_MediaLab_BreakoutQuestions.md
 
-**October 16th 2016 kick-off business/accounting team sprint ** https://github.com/HumanDynamics/RevolvingLoanHack/blob/master/ProjectPlan/Accounting/README.md
+**October 16th 2016 kick-off business/accounting team sprint** https://github.com/HumanDynamics/RevolvingLoanHack/blob/master/ProjectPlan/Accounting/README.md
 
 
 
