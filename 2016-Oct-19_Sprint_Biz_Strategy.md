@@ -1,6 +1,6 @@
 * Oct 19, 9am - 10am
 * COSI - Kendall Square
-* Attendees Expected: Ashish, Caitlin and Dazza
+* Attendees: Ashish, Caitlin
 
 Ashish Goel: Sloan Fellow 2017 at MIT Sloan School of Management
 https://www.linkedin.com/in/ashish-goel-01216a7
