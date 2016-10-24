@@ -2,10 +2,9 @@
 * Draft Agenda: Project Updates 
 
 * Oct 24
-* 3pm-4pm with Thomas Humpert
-* 4pm-5pm with Ashish Goel
-
 * Meeting Location: Cambridge Innovation Center (CIC) 5th Floor, Room Andros Island
+* 3pm-4pm Thomas Humpert
+* 4pm-5pm Ashish Goel
 * Attendees Expected: Thomas, Ashish, Caitlin and Dazza
 
 ## 3-4pm
