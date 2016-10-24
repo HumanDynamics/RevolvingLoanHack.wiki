@@ -11,7 +11,7 @@ https://www.linkedin.com/in/ashish-goel-01216a7
 * IDB Workshop Questions: https://github.com/HumanDynamics/RevolvingLoanHack/blob/master/ProjectPlan/IDB_MediaLab_BreakoutQuestions.md
 * October 16th 2016 business/accounting team sprint: https://github.com/HumanDynamics/RevolvingLoanHack/blob/master/ProjectPlan/Accounting/README.md
 
-## Notes Ashish
+## Notes: Ashish
 
 * Works backward from project deadlines to ensure that milestones are met 
 * Interested in working on a project with long-term plan and goals 
