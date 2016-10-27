@@ -7,6 +7,9 @@ This is the Kick-off night for our project and to get project participants to ge
 ## Business, Finance, Marketing
 * Proof of Concept, Hypotheses
 
+
+Talking about how to get money into a system. 
+
 ## Technical, Testing, Documentation, Design
 
 **If you want to learn more or contribute to this MIT open source project please sign-up here:**  
