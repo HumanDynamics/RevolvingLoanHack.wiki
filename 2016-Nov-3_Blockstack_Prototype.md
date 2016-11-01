@@ -13,4 +13,3 @@
 
 * Assuming a central account in Paypal 
 
-**Suggestions for additional agenda items welcome** 
