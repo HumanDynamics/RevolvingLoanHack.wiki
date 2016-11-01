@@ -1,7 +1,7 @@
 # Pulse 1
-* Agenda: Identity Set-Up, Rapid Prototyping 
+**Identity Set-Up, Rapid Prototyping** 
 * Nov 3, 7pm - 8:30pm
-* CIC, (3rd floor?)
+* MIT Media Lab
 * Attendees Expected: Jason, Dazza, Sam, Thomas, Caitlin
 
 ## Blockstack Setup + Prototype 
