@@ -13,3 +13,6 @@
 * Run through life-cycle events of end-user application, disbursal, payback and paydown of loan (Dazza)
 * Report on potential usability of Circle, PayPal, Ripple and Other Options (item [remains open](https://opencollab.slack.com/messages/blockchainborderbank))
 
+### Project Resources:
+* Project Page: http://law.mit.edu/blockchainborderbank
+* Project Slack Channel: https://opencollab.slack.com/messages/blockchainborderbank
