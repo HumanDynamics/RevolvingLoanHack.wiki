@@ -6,7 +6,7 @@
 
 ## Blockstack Setup + Prototype 
 
-* Jason to get us set-up
+* Jason to lead this the setup
 
 ## End-to-End User Scenarios 
 
