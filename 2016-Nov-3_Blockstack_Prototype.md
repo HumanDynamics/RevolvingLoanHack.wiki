@@ -3,6 +3,7 @@
 * Nov 3, 7pm - 8:30pm
 * MIT Media Lab
 * Attendees Expected: Jason, Dazza, Sam, Thomas, Caitlin
+* Invited: Evan, Jessica, Tafa
 
 ## Blockstack Setup + Prototype 
 
