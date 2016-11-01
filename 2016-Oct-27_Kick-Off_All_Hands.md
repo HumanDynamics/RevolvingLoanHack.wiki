@@ -1,5 +1,5 @@
 # Project Kick-off Meeting - All Hands
-* October 20th, 2016 from 5pm - 6:00pm
+* October 27th, 2016 from 5pm - 6:00pm
 * 1 Broadway, Cambridge MA; 4th Floor 
 
 This is the Kick-off night for our project and to get project participants to get involved in the Automated Loan Fund Project.
