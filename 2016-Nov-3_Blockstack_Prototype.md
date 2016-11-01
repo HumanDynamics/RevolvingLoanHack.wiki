@@ -1,5 +1,5 @@
 # Pulse 1
-**Identity Set-Up, Rapid Prototyping** 
+** Blockstack Identity Set-Up + Prototype** 
 * Nov 3, 7pm - 8:30pm
 * MIT Media Lab
 * Attendees Expected: Jason, Dazza, Sam, Thomas, Caitlin
